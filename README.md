@@ -25,3 +25,9 @@ This WordPress plugin records which hyperlinks are visible above the fold when v
 
 ## Development Notes
 This repository contains a wordpress plugin for tracking hyperlinks on homepage for site owners. Each implementation includes TODO comments outlining the future implementation steps. See `Explanation.md` for a high-level design overview.
+
+## Existing license notices
+
+The repository retains the GNU GPL version 3 text in `LICENSE`. The plugin's source header and Composer metadata also identify GPL-2.0-or-later. GPL version 3 is one of the versions available under that existing “or later” declaration. The complete GPL version 2 text is provided in `LICENSES/GPL-2.0.txt` for material expressly offered under GPL-2.0-or-later.
+
+Existing copyright and file-specific license notices continue to apply. This clarification does not replace the earlier license grants, assign copyright ownership, or grant permission to redistribute third-party material under different terms.

@@ -4,7 +4,7 @@
     "type"          : "project",
     "keywords"      : ["wordpress", "wp", "plugin"],
     "homepage"      : "https://github.com/akinsteph/sa-wp-assessment",
-    "license"       : "GPL-2.0+",
+    "license"       : "GPL-2.0-or-later",
     "authors"       : [
         {
             "name": "Stephen Akinola",
